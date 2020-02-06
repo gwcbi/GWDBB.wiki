@@ -1,0 +1,1 @@
+The Diabetes Control and Complications Trial (DCCT)
