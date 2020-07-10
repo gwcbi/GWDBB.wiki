@@ -1,7 +1,7 @@
-# iHMP Metabolomics Data #
+# Extended Human Microbiome Project (HMP1-II)#
 
 
-If you use the data software, please cite: Lloyd-Price, Jason, et al. **"Multi-omics of the gut microbial ecosystem in inflammatory bowel diseases."** Nature 569.7758 (2019): 655-662..
+If you use the data software, please cite: Lloyd-Price, Jason, et al. **"Strains, functions and dynamics in the expanded Human Microbiome Project."** Nature volume 550, pages61–66(2017).
 
 If you have questions, please direct it to :   
 
