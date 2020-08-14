@@ -1,6 +1,8 @@
 # Extended Human Microbiome Project (HMP1-II) #
 
 
+## Ciataion ##
+
 If you use the data software, please cite: Lloyd-Price, Jason, et al. **"Strains, functions and dynamics in the expanded Human Microbiome Project."** Nature volume 550, pages61–66(2017).
 
 If you have questions, please direct it to :   
