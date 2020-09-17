@@ -1,6 +1,16 @@
+# Reference
 If you use this data please cite : The TODAY Study Group. **"A Clinical Trial to Maintain Glycemic Control in Youth with Type 2 Diabetes."** N Engl J Med 2012; 366:2247-2256. DOI: 10.1056/NEJMoa1109333
 
+# Usage
 
+```
+library(GWDBB)
+summary(today_baseline)
+summary(today_fu)
+summary(today_lipids)
+```
+
+# Background
 ## General Description
 Increases in childhood obesity have been accompanied by an increased prevalence of type 2 diabetes mellitus (T2DM) in children and adolescents. Research has shown the importance of adequate treatment and management on the vascular disease progression of T2DM in adults, but research on the treatment and clinical course of T2DM in youth has been limited. the TODAY (Treatment Options for Type 2 Diabetes in Adolescents & Youth) study, was a randomized clinical trial of treatment for adolescents diagnosed with T2DM.
 
@@ -26,5 +36,3 @@ Individuals between the ages of 10 and 17 who met the following criteria were el
 
 ## Outcome
 Results showed rates of failure of 51.7% (120 of 232 participants) for metformin alone, 38.6% (90 of 233) for metformin plus rosiglitazone, and 46.6% (109 of 234) for metformin plus lifestyle intervention. The study found that metformin with the addition of rosiglitazone, but not the intervention program, was superior to metformin alone.
-
-# Usage
