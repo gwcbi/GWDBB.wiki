@@ -1,3 +1,8 @@
+## Disclaimer
+This is a synthetic data set inspired by the TODAY trial and it's observational follow-up. It should NOT be used for research purposes.
+
+The original study data can be requested here: https://repository.niddk.nih.gov/studies/today/.
+
 ## Reference
 If you use this data please cite : The TODAY Study Group. **"A Clinical Trial to Maintain Glycemic Control in Youth with Type 2 Diabetes."** N Engl J Med 2012; 366:2247-2256. DOI: 10.1056/NEJMoa1109333
 
