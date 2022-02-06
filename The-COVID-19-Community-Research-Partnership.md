@@ -10,6 +10,7 @@ If you use this data please cite : https://doi.org/10.1101/2021.10.10.21264812
 
 ```
 library(GWDBB)
+data(CRP)
 summary(crp_base)
 summary(crp_tests)
 ```
