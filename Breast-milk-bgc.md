@@ -8,7 +8,7 @@
 ## Background
 
 
-## Data
+### Data
 
 Row name:
 For example - “15a_m”:
@@ -27,4 +27,4 @@ Each cell mean the relative abundance. If we sum up a row, it should be equal to
 
 The tsv file contains all of the individual seqSight BGC profiling results together, we joined all of the tables and combined each relative abundance information together.
 
-## Analysis
+### Analysis
