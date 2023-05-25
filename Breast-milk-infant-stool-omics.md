@@ -1,4 +1,36 @@
-# Characterizing microbiome functions and dynamics between breast milk and the infant gut microbiome and metabolome #
+### Characterizing microbiome functions and dynamics between breast milk and the infant gut microbiome and metabolome #
+
+## Ciataion ##
+If you use the data software, please cite:
+
+If you have questions, please direct it to : 
+
+--------------------------------------------
+
+## Contents ##
+* [Description](#description)
+* [Requirements](#requirements)
+* [Load data](#load-data)
+* [Initial analyses](#initial-analyses)
+    * [Input Files](#input-files)
+    * [Output Files](#output-files)
+    * [Run analysis](#run-analysis)
+* [Visualization](#visualization)
+
+## Description ##
+
+Breast milk is the optimal source of nutrition for infants, and exclusive breastfeeding for the first six months offers numerous health benefits, reducing the risk of obesity, asthma, necrotizing enterocolitis, diabetes, and gastroenteritis. Breast milk not only provides essential nutrients but also supports the development of the infant gut microbiome, which has a significant impact on health. The composition of the breast milk microbiome varies between individuals and influences the infant gut microbiome through vertical transmission of bacteria. Understanding this relationship is particularly important for premature infants who are at a higher risk of complications related to microbiome imbalances. The nutrient content and microbiome composition of breast milk may differ in women who deliver prematurely, and the use of donor milk is recommended when necessary. The impact of pasteurization and freezing on the breast milk microbiome is not well-studied. Studying the breast milk microbiome's effects on the infant gut microbiome requires advanced techniques like shotgun metagenomic sequencing, which provides a comprehensive view of the microbial diversity in breast milk beyond just bacteria. This study aims to explore this relationship in premature infants using shotgun metagenomics and metabolomics, considering associated factors such as demographics and clinical aspects.
+
+![Breastmilk Graphical Representation](https://github.com/gwcbi/GWDBB/tree/master/blob/breastmilk.jpg)
+
+
+## Requirements ##
+
+Data are available in the R data package [GWDBB](https://github.com/gwcbi/GWDBB).
+
+Our visualization requires R [omicsPattern](https://github.com/omicsEye/omicsPattern).
+
+Omice community detection require Python package [m2clust](https://github.com/omicsEye/m2clust).
 
 
 ## Usage
