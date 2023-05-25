@@ -21,8 +21,7 @@ If you have questions, please direct it to :
 
 Breast milk is the optimal source of nutrition for infants, and exclusive breastfeeding for the first six months offers numerous health benefits, reducing the risk of obesity, asthma, necrotizing enterocolitis, diabetes, and gastroenteritis. Breast milk not only provides essential nutrients but also supports the development of the infant gut microbiome, which has a significant impact on health. The composition of the breast milk microbiome varies between individuals and influences the infant gut microbiome through vertical transmission of bacteria. Understanding this relationship is particularly important for premature infants who are at a higher risk of complications related to microbiome imbalances. The nutrient content and microbiome composition of breast milk may differ in women who deliver prematurely, and the use of donor milk is recommended when necessary. The impact of pasteurization and freezing on the breast milk microbiome is not well-studied. Studying the breast milk microbiome's effects on the infant gut microbiome requires advanced techniques like shotgun metagenomic sequencing, which provides a comprehensive view of the microbial diversity in breast milk beyond just bacteria. This study aims to explore this relationship in premature infants using shotgun metagenomics and metabolomics, considering associated factors such as demographics and clinical aspects.
 
-![Breastmilk Graphical Representation](https://github.com/gwcbi/GWDBB/tree/master/blob/breastmilk.jpg)
-
+![image](https://github.com/gwcbi/GWDBB/assets/126205054/1f05c4b1-9caf-4cca-b728-51aef89e6954)
 
 ## Requirements ##
 
