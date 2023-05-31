@@ -11,11 +11,11 @@ If you have questions, please direct it to :
 * [Description](#description)
 * [Requirements](#requirements)
 * [Load data](#load-data)
-* [Initial analyses](#initial-analyses)
-    * [Input Files](#input-files)
-    * [Output Files](#output-files)
-    * [Run analysis](#run-analysis)
-* [Visualization](#visualization)
+* [Data Types](#data-types)
+    * [Metadata](#metadata)
+    * [Microbial Species](#microbial-species)
+    * [Microbial Biosynthetic Gene Clusters](#microbial-biosynthetic-gene-clusters)
+
 
 ## Description ##
 
