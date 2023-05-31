@@ -45,13 +45,28 @@ data(stool_BGC)
 
 ## Metadata ##
 
+### Breastmilk Sample Metadata
+
+
+### Infant Stool Metadata
+
 ## Microbial Species ##
+
+### Breastmilk
+
+### Infant Stool
 
 ## Microbial Biosynthetic Gene Clusters ##
 
+### Breastmilk
+
+### Infant Stool
+
 ## Metabolize ##
 
-### Stool Omics Data
+### Infant Stool
+
+
 
 Row name:
 For example - “16a_f”:
