@@ -45,22 +45,80 @@ data(stool_BGC)
 
 ## Metadata ##
 
-### Breastmilk Sample Metadata
+### Breastmilk
 
 
-### Infant Stool Metadata
+### Infant Stool
 
 ## Microbial Species ##
 
 ### Breastmilk
 
+Row name:
+Species name
+
+Column name:
+Sample information: for example - 32a
+32 - sample id
+a - visit time point
+
+Cell:
+Each cell mean the relative abundance. If we sum up a column, it should be equal to 100.
+
+The tsv file contains all of the individual metaphlan taxanomic profiling results together, we joined all of the tables and combined the each relative abundance information together.
+
+
 ### Infant Stool
+
+Row name:
+Species name
+
+Column name:
+Sample information: for example - 20d
+20 - sample id
+d - visit time point (i.e. it could be a, b, c or d)
+
+Cell:
+Each cell mean the relative abundance. If we sum up a column, it should be equal to 100.
+
+The tsv file contains all of the individual metaphlan taxanomic profiling results together, we joined all of the tables and combined the each relative abundance information together.
+
 
 ## Microbial Biosynthetic Gene Clusters ##
 
 ### Breastmilk
 
+Row name:
+For example - “15a_m”:
+The numeric number like “15” means the sample id.
+The following character like “a,b,c,d” means visit time point.
+The last part “-m” means it is breastmilk sample and “_f” means it is from fecal sample.
+
+Column name:
+Each column represents one BGC, it contains the the BGC short description, BGC class.
+
+Cell:
+Each cell mean the relative abundance. If we sum up a row, it should be equal to 1.
+
+The tsv file contains all of the individual seqSight BGC profiling results together, we joined all of the tables and combined each relative abundance information together.
+
+
 ### Infant Stool
+
+Row name:
+For example - “16a_f”:
+The numeric number like “15” means the sample id.
+The following character like “a,b,c,d” means visit time point.
+The last part “-m” means it is breastmilk sample and “_f” means it is from fecal sample.
+
+Column name:
+Each column represents one BGC, it contains the the BGC short description, BGC class.
+
+Cell:
+Each cell mean the relative abundance. If we sum up a row, it should be equal to 1.
+
+The tsv file contains all of the individual seqSight BGC profiling results together, we joined all of the tables and combined each relative abundance information together.
+
 
 ## Metabolize ##
 
@@ -87,6 +145,7 @@ Each cell mean the relative abundance. If we sum up a row, it should be equal to
 The tsv file contains all of the individual seqSight BGC profiling results together, we joined all of the tables and combined each relative abundance information together.
 
 ### Breastmilk BGC Data
+
 Row name: For example - “15a_m”:
 
 The numeric number like “15” means the sample id.
@@ -102,6 +161,7 @@ Cell: Each cell mean the relative abundance. If we sum up a row, it should be eq
 The tsv file contains all of the individual seqSight BGC profiling results together, we joined all of the tables and combined each relative abundance information together.
 
 ### Breastmilk Infant Microbiome Data
+
 Row name: Species name
 
 Column name: Sample information: for example - 20d
@@ -115,6 +175,7 @@ Cell: Each cell mean the relative abundance. If we sum up a column, it should be
 The tsv file contains all of the individual metaphlan taxanomic profiling results together, we joined all of the tables and combined the each relative abundance information together.
 
 ### Breastmilk Microbiome Data
+
 Row name: Species name
 
 Column name: Sample information: for example - 32a 32 - sample id a - visit time point
@@ -125,4 +186,3 @@ The tsv file contains all of the individual metaphlan taxanomic profiling result
 
 
 
-### Analysis
