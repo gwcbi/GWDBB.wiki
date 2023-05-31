@@ -27,9 +27,6 @@ Breast milk is the optimal source of nutrition for infants, and exclusive breast
 
 Data are available in the R data package [GWDBB](https://github.com/gwcbi/GWDBB).
 
-Our visualization requires R [omicsPattern](https://github.com/omicsEye/omicsPattern).
-
-Omice community detection require Python package [m2clust](https://github.com/omicsEye/m2clust).
 
 
 ## Usage
