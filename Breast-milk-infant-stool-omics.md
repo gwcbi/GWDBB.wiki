@@ -47,12 +47,17 @@ data(stool_BGC)
 
 ### Breastmilk
 
+https://github.com/gwcbi/GWDBB/blob/master/data/mother_metadata.RData
 
 ### Infant Stool
+
+https://github.com/gwcbi/GWDBB/blob/master/data/infant_metadata.RData
 
 ## Microbial Species ##
 
 ### Breastmilk
+
+https://github.com/gwcbi/GWDBB/blob/master/data/breastmilk_microbiome.RData
 
 Row name:
 Species name
@@ -69,6 +74,8 @@ The tsv file contains all of the individual metaphlan taxanomic profiling result
 
 
 ### Infant Stool
+
+https://github.com/gwcbi/GWDBB/blob/master/data/infant_microbiome.RData
 
 Row name:
 Species name
@@ -88,6 +95,8 @@ The tsv file contains all of the individual metaphlan taxanomic profiling result
 
 ### Breastmilk
 
+https://github.com/gwcbi/GWDBB/blob/master/data/breastmilk_BGC.RData
+
 Row name:
 For example - “15a_m”:
 The numeric number like “15” means the sample id.
@@ -104,6 +113,8 @@ The tsv file contains all of the individual seqSight BGC profiling results toget
 
 
 ### Infant Stool
+
+https://github.com/gwcbi/GWDBB/blob/master/data/stool_BGC.RData
 
 Row name:
 For example - “16a_f”:
