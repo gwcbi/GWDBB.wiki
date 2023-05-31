@@ -1,6 +1,6 @@
 ### Characterizing microbiome functions and dynamics between breast milk and the infant gut microbiome and metabolome #
 
-## Ciataion ##
+## Citation ##
 The above study is not published yet.
 
 If you have questions, please direct it to : 
