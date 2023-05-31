@@ -29,7 +29,7 @@ Data are available in the R data package [GWDBB](https://github.com/gwcbi/GWDBB)
 
 
 
-## Usage
+## Load Data ##
 
 ```
 library(GWDBB)
