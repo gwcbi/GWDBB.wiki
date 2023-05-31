@@ -15,6 +15,7 @@ If you have questions, please direct it to :
     * [Metadata](#metadata)
     * [Microbial Species](#microbial-species)
     * [Microbial Biosynthetic Gene Clusters](#microbial-biosynthetic-gene-clusters)
+    * [Metabolize](#metabolize)
 
 
 ## Description ##
@@ -42,6 +43,13 @@ data(stool_BGC)
 
 ## Data Types ##
 
+## Metadata ##
+
+## Microbial Species ##
+
+## Microbial Biosynthetic Gene Clusters ##
+
+## Metabolize ##
 
 ### Stool Omics Data
 
