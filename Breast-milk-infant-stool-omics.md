@@ -40,7 +40,7 @@ data(infant_microbiome)
 data(stool_BGC)
 ```
 
-## Load Data ##
+## Data Types ##
 
 
 ### Stool Omics Data
