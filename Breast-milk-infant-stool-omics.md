@@ -34,12 +34,14 @@ Omice community detection require Python package [m2clust](https://github.com/om
 
 ## Usage
 
+```
 library(GWDBB)
 data(breastmilk_microbiome)
 data(breastmilk_BGC)
 data(infant_microbiome)
 data(infant_microbiome)
 data(stool_BGC)
+```
 
 ## Background
 
