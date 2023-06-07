@@ -111,7 +111,10 @@ The tsv file contains all of the individual metaphlan taxanomic profiling result
 
 ### Breastmilk
 
-https://github.com/gwcbi/GWDBB/blob/master/data/breastmilk_BGC.RData
+Abundance of Microbial BGC species from breastmilk sample can be found at here: [Breastmilk BGC](https://github.com/gwcbi/GWDBB/blob/master/data/breastmilk_BGC.RData)
+
+The table includes 77 rows and 2444 columns
+
 
 Row name:
 For example - “15a_m”:
@@ -130,7 +133,11 @@ The tsv file contains all of the individual seqSight BGC profiling results toget
 
 ### Infant Stool
 
-https://github.com/gwcbi/GWDBB/blob/master/data/stool_BGC.RData
+Abundance of Microbial BGC species from infant stool sample can be found at here: [Infant Stool BGC](https://github.com/gwcbi/GWDBB/blob/master/data/stool_BGC.RData)
+
+
+The table includes 74 rows and 2444 columns
+
 
 Row name:
 For example - “16a_f”:
@@ -151,4 +158,7 @@ The tsv file contains all of the individual seqSight BGC profiling results toget
 
 ### Infant Stool
 
-https://github.com/gwcbi/GWDBB/blob/master/data/infant_metabolite.RData
+Abundance of Metabolite species from infant stool sample can be found at here: [Infant Stool Metabolite](https://github.com/gwcbi/GWDBB/blob/master/data/infant_metabolite.RData)
+
+The table includes 71 rows and 1157 columns
+
