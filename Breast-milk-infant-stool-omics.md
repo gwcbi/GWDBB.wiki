@@ -1,7 +1,7 @@
 ### Characterizing microbiome functions and dynamics between breast milk and the infant gut microbiome and metabolome #
 
 ## Citation ##
-The above study is not published yet.
+Characterizing microbiome functions and dynamics between breast milk and the infant gut microbiome and metabolome. 2023
 
 If you have questions, please direct it to : 
 
@@ -46,8 +46,11 @@ data(stool_BGC)
 ## Metadata ##
 
 ### Breastmilk
+Breastmilk metadata is a table with 36 rows and 34 columns.
+The rows include values.
+The columns include sampleID, MaternalAge, MaritalStatus, Height, Weight, BMI, Ethnicity, race, etc.
+The table can be directly downloaded from [Breastmilk Metadata](https://github.com/gwcbi/GWDBB/blob/master/data/mother_metadata.RData)
 
-https://github.com/gwcbi/GWDBB/blob/master/data/mother_metadata.RData
 
 ### Infant Stool
 
