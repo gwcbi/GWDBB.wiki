@@ -57,7 +57,7 @@ The table can be directly downloaded from [Breastmilk Metadata](https://github.c
 
 ### Infant Stool
 
-infant Stool metadata is a table with 74 rows and 35 columns.
+Infant Stool metadata is a table with 74 rows and 35 columns.
 
 The rows include values.
 
@@ -69,7 +69,9 @@ The table can be directly downloaded from [Infant Metadata](https://github.com/g
 
 ### Breastmilk
 
-https://github.com/gwcbi/GWDBB/blob/master/data/breastmilk_microbiome.RData
+Abundance of Microbial species from breastmilk sample can be found at here: [Breastmilk Microbiome](https://github.com/gwcbi/GWDBB/blob/master/data/breastmilk_microbiome.RData)
+
+The table includes 201 rows and 42 columns
 
 Row name:
 Species name
@@ -87,7 +89,9 @@ The tsv file contains all of the individual metaphlan taxanomic profiling result
 
 ### Infant Stool
 
-https://github.com/gwcbi/GWDBB/blob/master/data/infant_microbiome.RData
+Abundance of Microbial species from infant stool sample can be found at here: [Infant Stool Microbiome](https://github.com/gwcbi/GWDBB/blob/master/data/infant_microbiome.RData)
+
+The table includes 201 rows and 61 columns
 
 Row name:
 Species name
@@ -143,7 +147,7 @@ Each cell mean the relative abundance. If we sum up a row, it should be equal to
 The tsv file contains all of the individual seqSight BGC profiling results together, we joined all of the tables and combined each relative abundance information together.
 
 
-## Metabolize ##
+## Metabolite ##
 
 ### Infant Stool
 
