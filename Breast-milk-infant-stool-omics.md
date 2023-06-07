@@ -47,14 +47,23 @@ data(stool_BGC)
 
 ### Breastmilk
 Breastmilk metadata is a table with 36 rows and 34 columns.
+
 The rows include values.
+
 The columns include sampleID, MaternalAge, MaritalStatus, Height, Weight, BMI, Ethnicity, race, etc.
+
 The table can be directly downloaded from [Breastmilk Metadata](https://github.com/gwcbi/GWDBB/blob/master/data/mother_metadata.RData)
 
 
 ### Infant Stool
 
-https://github.com/gwcbi/GWDBB/blob/master/data/infant_metadata.RData
+infant Stool metadata is a table with 74 rows and 35 columns.
+
+The rows include values.
+
+The columns include Name, ExternalID, VisitTime, GestationalAgeDay, GestationalAgeWeek, GestationalAgeCategory, BirthWeight, sex, DaysinNICU,  etc.
+
+The table can be directly downloaded from [Infant Metadata](https://github.com/gwcbi/GWDBB/blob/master/data/infant_metadata.RData)
 
 ## Microbial Species ##
 
