@@ -84,7 +84,7 @@ Sample information: for example - 32a
 a - visit time point
 
 Cell:
-Each cell mean the relative abundance. If we sum up a column, it should be equal to 100.
+Each cell means the relative abundance. If we sum up a column, it should be equal to 100.
 
 The tsv file contains all of the individual metaphlan taxanomic profiling results together, we joined all of the tables and combined the each relative abundance information together.
 
@@ -106,7 +106,7 @@ Sample information: for example - 20d
 d - visit time point (i.e. it could be a, b, c or d)
 
 Cell:
-Each cell mean the relative abundance. If we sum up a column, it should be equal to 100.
+Each cell means the relative abundance. If we sum up a column, it should be equal to 100.
 
 The tsv file contains all of the individual metaphlan taxanomic profiling results together, we joined all of the tables and combined the each relative abundance information together.
 
@@ -145,7 +145,7 @@ The table includes 74 rows and 2444 columns
 
 Row name:
 For example - “16a_f”:
-The numeric number like “15” means the sample id.
+The numeric number like “16” means the sample id.
 The following character like “a,b,c,d” means visit time point.
 The last part “-m” means it is breastmilk sample and “_f” means it is from fecal sample.
 
@@ -153,7 +153,7 @@ Column name:
 Each column represents one BGC, it contains the the BGC short description, BGC class.
 
 Cell:
-Each cell mean the relative abundance. If we sum up a row, it should be equal to 1.
+Each cell means the relative abundance. If we sum up a row, it should be equal to 1.
 
 The tsv file contains all of the individual seqSight BGC profiling results together, we joined all of the tables and combined each relative abundance information together.
 
