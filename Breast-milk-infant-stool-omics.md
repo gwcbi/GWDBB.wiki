@@ -78,7 +78,9 @@ Species name
 
 Column name:
 Sample information: for example - 32a
+
 32 - sample id
+
 a - visit time point
 
 Cell:
@@ -98,7 +100,9 @@ Species name
 
 Column name:
 Sample information: for example - 20d
+
 20 - sample id
+
 d - visit time point (i.e. it could be a, b, c or d)
 
 Cell:
