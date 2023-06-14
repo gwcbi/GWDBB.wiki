@@ -17,7 +17,7 @@ If you have questions, please direct it to :
     * [Metadata](#metadata)
     * [Microbial Species](#microbial-species)
     * [Microbial Biosynthetic Gene Clusters](#microbial-biosynthetic-gene-clusters)
-    * [Metabolize](#metabolize)
+    * [Metabolite](#metabolite)
 
 
 ## Description ##
