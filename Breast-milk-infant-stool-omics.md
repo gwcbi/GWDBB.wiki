@@ -3,10 +3,10 @@
 ## Citation ##
 ### Characterizing microbiome functions and dynamics between breast milk and the infant gut microbiome and metabolome ###
 
-_Ali Rahnavard1, Shira Levy2, Keriann Schulkers3, Melena Robertson3, Tyson Dawson1, Sarah Bengtson2, Xinyang Zhang1, Isabel Hefner3, Lesya Tomlinson3, David Kling3, Nicholas Lee3, Raj Baveja4, Robin Baker4, Keylie M. Gibson1,5, Keith A. Crandall1, Suchitra K. Hourigan2_
+Ali Rahnavard, Shira Levy, Keriann Schulkers, Melena Robertson, Tyson Dawson, Sarah Bengtson, Xinyang Zhang, Isabel Hefner, Lesya Tomlinson, David Kling, Nicholas Lee, Raj Baveja, Robin Baker, Keylie M. Gibson, Keith A. Crandall, Suchitra K. Hourigan, 2023+, _under preparation_
 
-If you have questions, please direct it to : 
-
+If you have questions, please direct them to: 
+rahnavard@gwu.edu
 --------------------------------------------
 
 ## Contents ##
